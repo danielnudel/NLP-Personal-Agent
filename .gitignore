@@ -7,6 +7,10 @@ qroc.key
 .env.*
 !.env.example
 
+# Data corpus files
+data/*.txt
+!data/.gitkeep
+
 # Virtual environments
 .venv/
 venv/
