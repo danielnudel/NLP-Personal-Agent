@@ -1,0 +1,8 @@
+TEST									
+Count	# of A	# of C	# of G	# of T	# of sites	46	58	88	91
+10	0	0	0	4	4	T	T	T	T
+10	0	1	0	3	4	C	T	T	T
+10	0	1	0	3	4	T	C	T	T
+10	0	1	0	3	4	T	T	C	T
+10	0	1	0	3	4	T	T	T	C
+10	0	4	0	0	4	C	C	C	C
